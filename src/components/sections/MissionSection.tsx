@@ -29,7 +29,7 @@ export const MissionSection = () => {
             </div>
             <h3 className="text-2xl font-bold mb-4 text-foreground">What I’m Creating</h3>
             <p className="text-muted-foreground leading-relaxed">
-              I’m working on a lot at once . SaaS, content, university, training. I’m the kind of person who carries a whole universe of ideas and dreams. At the moment, I’m (almost) fully focused on VERDYCT : a SaaS with the potential to grow into a billion-dollar platform.
+              I carry a whole universe of ideas at once — SaaS, content, university, training. Right now I’m going deep instead of wide: mastering AI security and red teaming, building in public, and shipping Shotoku with Julius. Skill and reputation first, the rest follows.
             </p>
           </Card>
 

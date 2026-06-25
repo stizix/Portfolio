@@ -4,34 +4,38 @@ import { ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
-    name: "Verdyct",
-    description: "Verdyct is a multi-agent intelligence that evaluates startup ideas with real market signals and exposes which ones can actually win.",
-    tech: ["Qdrant", "Lovable", "LLMs", "ML"],
+    name: "Shotoku",
+    description: "A CLI that governs the critical decisions of your AI agents — so the important calls don't get made in the dark. Building it with Julius.",
+    tech: ["CLI", "LLMs", "Agents", "TypeScript"],
     gradient: "from-primary to-secondary",
+    status: "Building",
     github: undefined,
     website: undefined,
   },
   {
-    name: "OMYA",
-    description: "OMYA turns recorded lectures into clarity — summaries, flashcards, quizzes. Every course, mastered automatically.",
-    tech: ["Django", "LLMs", "TailWinds"],
+    name: "AI Red Teaming",
+    description: "Going deep on AI security — probing, breaking and stress-testing models. No service for sale yet. Building the skill, the name and the community first.",
+    tech: ["AI Security", "Red Teaming", "Research"],
     gradient: "from-secondary to-primary",
+    status: "In progress",
+    github: undefined,
+    website: undefined,
+  },
+  {
+    name: "Verdyct",
+    description: "A multi-agent intelligence that pressure-tests startup ideas with real market signals. Three lives so far — currently paused, lessons banked.",
+    tech: ["Qdrant", "LLMs", "Multi-agent", "ML"],
+    gradient: "from-primary via-secondary to-primary",
+    status: "Paused",
     github: undefined,
     website: undefined,
   },
   {
     name: "StarDream",
-    description: "You'll understand soon.",
+    description: "The long game. You'll understand soon.",
     tech: [],
     gradient: "from-primary via-secondary to-primary",
-    github: undefined,
-    website: undefined,
-  },
-  {
-    name: "NLA",
-    description: "This is my old AI agency . Might reappear one day.",
-    tech: [],
-    gradient: "from-primary via-secondary to-primary",
+    status: "Vision",
     github: undefined,
     website: undefined,
   },
@@ -65,7 +69,14 @@ export const ProjectsSection = () => {
               <div className="relative z-10">
                 <div className="mb-4">
                   <div className="flex items-center justify-between mb-2">
-                    <h3 className="text-2xl font-bold text-foreground">{project.name}</h3>
+                    <div className="flex items-center gap-3">
+                      <h3 className="text-2xl font-bold text-foreground">{project.name}</h3>
+                      {project.status && (
+                        <span className="px-2.5 py-0.5 text-[11px] font-mono rounded-full border border-primary/20 bg-muted/50 text-muted-foreground whitespace-nowrap">
+                          {project.status}
+                        </span>
+                      )}
+                    </div>
                     <div className="flex gap-2">
                       {project.github && (
                         <Button 

@@ -3,6 +3,7 @@ import { HeroSection } from "@/components/sections/HeroSection";
 import { MissionSection } from "@/components/sections/MissionSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
 import { StorySection } from "@/components/sections/StorySection";
+import { TrackRecordSection } from "@/components/sections/TrackRecordSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
 import { ContentSection } from "@/components/sections/ContentSection";
 import { ContactSection } from "@/components/sections/ContactSection";
@@ -38,6 +39,7 @@ const Index = () => {
         <MissionSection />
         <ProjectsSection />
         <StorySection />
+        <TrackRecordSection />
         <SkillsSection />
         <ContentSection />
         <ContactSection />

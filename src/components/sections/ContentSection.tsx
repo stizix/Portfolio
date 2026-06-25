@@ -49,12 +49,12 @@ const socialPlatforms = [
   },
   {
     platform: "Twitter/X",
-    handle: "@issa",
-    description: "Tech thoughts, hot takes & dev threads",
-    followers: "0",
+    handle: "@prunier_issa",
+    description: "Building in public, AI/cyber takes & honest logs — my main feed",
+    followers: "Building it",
     icon: Twitter,
     color: "text-sky-400",
-    link: "https://r.mtdv.me/dontclickthisisstupid",
+    link: "https://x.com/prunier_issa",
   },
 ];
 

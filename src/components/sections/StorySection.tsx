@@ -26,6 +26,12 @@ const storyArcs = [
       "Started launching multiple SaaS projects and went all-in on product. I became a finalist at my first AI hackathon out of 350 participants, proving to myself that I belong in the arena.",
   },
   {
+    year: "2026",
+    title: "The Skill Era",
+    description:
+      "Stopped chasing quick wins and pivots. Went deep on AI security and red teaming, started building a name and a community, and began shipping Shotoku with Julius. Less hype, more craft.",
+  },
+  {
     year: "Next",
     title: " The Bigger Picture",
     description:

@@ -196,7 +196,7 @@ export const ContactSection = () => {
                 <p>
                   <span className="text-foreground font-semibold">Email</span>
                   <br />
-                  <a href="mailtoissa@nla-tech.com" className="text-primary hover:underline">
+                  <a href="mailto:issa@nla-tech.com" className="text-primary hover:underline">
                     issa@nla-tech.com
                   </a>
                 </p>
@@ -216,8 +216,8 @@ export const ContactSection = () => {
             <Card className="p-8 bg-card/50 backdrop-blur-sm border-primary/20">
               <h3 className="text-2xl font-bold mb-6">Follow My Work</h3>
               <p className="text-muted-foreground mb-4">
-                I share builds in public, logs of my journey, and behind-the-scenes of projects like Verdyct, OMYA and
-                StarDream.
+                I share builds in public, logs of my journey, and behind-the-scenes of projects like Shotoku, Verdyct
+                and StarDream.
               </p>
               <div className="flex gap-4">
                 <Button
@@ -246,7 +246,7 @@ export const ContactSection = () => {
                   className="border-primary/20 hover:border-primary hover:bg-primary/10"
                   asChild
                 >
-                  <a href="https://twitter.com/issa_prunier" target="_blank" rel="noopener noreferrer">
+                  <a href="https://x.com/prunier_issa" target="_blank" rel="noopener noreferrer">
                     <Twitter className="w-5 h-5" />
                   </a>
                 </Button>
@@ -263,7 +263,7 @@ export const ContactSection = () => {
         </div>
 
         <div className="mt-20 text-center text-sm text-muted-foreground">
-          <p className="font-mono">© 2025 Issa. Part of the StarDream arc.</p>
+          <p className="font-mono">© 2026 Issa. Part of the StarDream arc.</p>
         </div>
       </div>
     </section>
