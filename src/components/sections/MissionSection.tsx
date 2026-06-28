@@ -29,7 +29,7 @@ export const MissionSection = () => {
             </div>
             <h3 className="text-2xl font-bold mb-4 text-foreground">What I’m Creating</h3>
             <p className="text-muted-foreground leading-relaxed">
-              I carry a whole universe of ideas at once — SaaS, content, university, training. Right now I’m going deep instead of wide: mastering AI security and red teaming, building in public, and shipping Shotoku with Julius. Skill and reputation first, the rest follows.
+              I carry a whole universe of ideas at once — SaaS, content, university, training. Right now I’m going deep instead of wide: mastering AI security and red teaming, building in public, and shipping Shotoku. Skill and reputation first, the rest follows.
             </p>
           </Card>
 

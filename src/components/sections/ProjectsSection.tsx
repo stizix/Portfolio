@@ -5,7 +5,7 @@ import { ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     name: "Shotoku",
-    description: "A CLI that governs the critical decisions of your AI agents — so the important calls don't get made in the dark. Building it with Julius.",
+    description: "A CLI that governs the critical decisions of your AI agents — so the important calls don't get made in the dark.",
     tech: ["CLI", "LLMs", "Agents", "TypeScript"],
     gradient: "from-primary to-secondary",
     status: "Building",

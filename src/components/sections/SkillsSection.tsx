@@ -1,111 +1,86 @@
 import { Card } from "@/components/ui/card";
-import { Code, Palette, Zap, Database, Brain, Rocket } from "lucide-react";
+import { Code, Brain, ShieldAlert, Rocket } from "lucide-react";
 
-const skills = [
+const areas = [
   {
-    icon: Brain,
-    name: "Fast Learning",
-    level: 95,
-    label: "Expert",
+    icon: Code,
+    title: "Build 0 → 1",
+    line: "I take a raw idea to a working product fast. Proven under pressure: 4th out of 350 engineers at a Station F hackathon.",
+    tags: ["React", "TypeScript", "Tailwind", "Python", "Django"],
     color: "text-primary",
   },
   {
-    icon: Zap,
-    name: "Rapid Prototyping",
-    level: 93,
-    label: "Expert",
+    icon: Brain,
+    title: "AI & Agents",
+    line: "LLM apps that actually do something — multi-agent systems and retrieval, not a chatbot wrapped in hype.",
+    tags: ["LLMs", "Multi-agent", "RAG", "Qdrant", "Prompt eng."],
     color: "text-secondary",
+  },
+  {
+    icon: ShieldAlert,
+    title: "AI Security",
+    line: "Where I'm going deep right now: breaking models before someone with worse intentions does.",
+    tags: ["Red teaming", "Jailbreaks", "Prompt injection", "Model probing"],
+    color: "text-primary",
   },
   {
     icon: Rocket,
-    name: "Entrepreneurial Mindset",
-    level: 90,
-    label: "Advanced",
-    color: "text-primary",
-  },
-  {
-    icon: Palette,
-    name: "Creative Direction",
-    level: 85,
-    label: "Advanced",
-    color: "text-secondary",
-  },
-  {
-    icon: Code,
-    name: "Product Building",
-    level: 88,
-    label: "Expert",
-    color: "text-primary",
-  },
-  {
-    icon: Database,
-    name: "Systems Thinking",
-    level: 91,
-    label: "Expert",
+    title: "How I operate",
+    line: "I learn anything fast, ship under real constraints, and build in public. Four years of failed ventures taught me how to keep going.",
+    tags: ["Build in public", "Fast learner", "Ship under constraint"],
     color: "text-secondary",
   },
 ];
-
 
 export const SkillsSection = () => {
   return (
     <section className="py-32 px-6 relative">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-secondary/5 to-transparent pointer-events-none"></div>
-      
-      <div className="max-w-7xl mx-auto relative z-10">
+
+      <div className="max-w-5xl mx-auto relative z-10">
         <div className="text-center mb-16 opacity-0 animate-slide-up">
           <h2 className="text-5xl md:text-6xl font-bold text-glow-secondary mb-4">
-            Skills & Superpowers
+            What I Bring
           </h2>
-          <p className="text-xl text-muted-foreground">
-            Mastery through continuous learning and practice.
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            No fake percentage bars. Here's what I can actually do, and where I'm pushing next.
           </p>
           <div className="h-1 w-24 bg-gradient-to-r from-secondary to-primary mx-auto rounded-full mt-6"></div>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {skills.map((skill, index) => (
+        <div className="grid md:grid-cols-2 gap-6">
+          {areas.map((area, index) => (
             <Card
-              key={skill.name}
-              className="p-6 bg-card/50 backdrop-blur-sm border-primary/20 hover:border-primary/50 transition-all duration-300 hover:box-glow group opacity-0 animate-slide-up"
-              style={{ animationDelay: `${index * 50}ms` }}
+              key={area.title}
+              className="p-7 bg-card/50 backdrop-blur-sm border-primary/20 hover:border-primary/50 transition-all duration-300 hover:box-glow group opacity-0 animate-slide-up"
+              style={{ animationDelay: `${index * 80}ms` }}
             >
               <div className="flex items-center gap-4 mb-4">
                 <div className="p-3 rounded-lg bg-primary/10 group-hover:scale-110 transition-transform">
-                  <skill.icon className={`w-6 h-6 ${skill.color}`} />
+                  <area.icon className={`w-6 h-6 ${area.color}`} />
                 </div>
-                <h3 className="text-lg font-bold text-foreground">{skill.name}</h3>
+                <h3 className="text-xl font-bold text-foreground">{area.title}</h3>
               </div>
 
-              <div className="space-y-2">
-                <div className="flex justify-between text-sm text-muted-foreground">
-                  <span>Level</span>
-                  <span className="font-semibold text-primary">{skill.label}</span>
-                </div>
-                <div className="h-2 bg-muted rounded-full overflow-hidden">
-                  <div
-                    className="h-full bg-gradient-to-r from-primary to-secondary rounded-full transition-all duration-1000 ease-out"
-                    style={{
-                      width: `${skill.level}%`,
-                      animationDelay: `${index * 100}ms`,
-                    }}
-                  ></div>
-                </div>
+              <p className="text-muted-foreground leading-relaxed mb-5">{area.line}</p>
+
+              <div className="flex flex-wrap gap-2">
+                {area.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-3 py-1 text-xs font-mono bg-muted/50 text-foreground rounded-full border border-primary/20"
+                  >
+                    {tag}
+                  </span>
+                ))}
               </div>
             </Card>
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <Card className="inline-block p-8 bg-card/50 backdrop-blur-sm border-primary/20 opacity-0 animate-slide-up [animation-delay:400ms]">
-            <h3 className="text-2xl font-bold mb-4 gradient-text">
-              Always Learning, Always Growing
-            </h3>
-            <p className="text-muted-foreground max-w-2xl">
-              World evolves rapidly, and so do I. 
-            </p>
-          </Card>
-        </div>
+        <p className="text-center text-sm text-muted-foreground font-mono mt-12 opacity-0 animate-slide-up">
+          // Still early. The list gets longer every month.
+        </p>
       </div>
     </section>
   );

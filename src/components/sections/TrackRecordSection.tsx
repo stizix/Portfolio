@@ -49,7 +49,7 @@ const ventures = [
     age: "17",
     tag: "SaaS · Hackathon",
     description:
-      "Met Julius, spent our last savings on a Paris hackathon. Finished 4th / 350 engineers at Station F. Built the multi-agent idea validator for 3 months, got a few free users.",
+      "Teamed up with a cofounder and spent our last savings on a Paris hackathon. Finished 4th / 350 engineers at Station F. Built the multi-agent idea validator for 3 months, got a few free users.",
     revenue: 0,
     status: "killed" as Status,
     lesson: "Market too small, product too close to a wrapper.",
@@ -89,7 +89,7 @@ const ventures = [
     age: "18",
     tag: "Skill · CLI",
     description:
-      "No service to sell yet. Going deep on AI red teaming, building a name and a community first. On the side, Shotoku with Julius — a CLI to govern the critical decisions of AI agents.",
+      "No service to sell yet. Going deep on AI red teaming, building a name and a community first. On the side, Shotoku — a CLI to govern the critical decisions of AI agents.",
     revenue: 0,
     status: "active" as Status,
     lesson: "This time: build the skill, don't repeat the pattern.",

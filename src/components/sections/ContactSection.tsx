@@ -61,7 +61,7 @@ export const ContactSection = () => {
         // Fallback vers mailto si EmailJS n'est pas configuré
         const subject = encodeURIComponent(`Contact from ${formData.name}`);
         const body = encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`);
-        window.location.href = `mailto:issa@nla-tech.com?subject=${subject}&body=${body}`;
+        window.location.href = `mailto:issaprvj@gmail.com?subject=${subject}&body=${body}`;
         setIsSubmitting(false);
         return;
       }
@@ -73,7 +73,7 @@ export const ContactSection = () => {
           from_name: formData.name,
           from_email: formData.email,
           message: formData.message,
-          to_email: "issa@nla-tech.com",
+          to_email: "issaprvj@gmail.com",
         },
         publicKey
       );
@@ -196,8 +196,8 @@ export const ContactSection = () => {
                 <p>
                   <span className="text-foreground font-semibold">Email</span>
                   <br />
-                  <a href="mailto:issa@nla-tech.com" className="text-primary hover:underline">
-                    issa@nla-tech.com
+                  <a href="mailto:issaprvj@gmail.com" className="text-primary hover:underline">
+                    issaprvj@gmail.com
                   </a>
                 </p>
                 <p>

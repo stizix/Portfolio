@@ -29,7 +29,7 @@ const storyArcs = [
     year: "2026",
     title: "The Skill Era",
     description:
-      "Stopped chasing quick wins and pivots. Went deep on AI security and red teaming, started building a name and a community, and began shipping Shotoku with Julius. Less hype, more craft.",
+      "Stopped chasing quick wins and pivots. Went deep on AI security and red teaming, started building a name and a community, and began shipping Shotoku. Less hype, more craft.",
   },
   {
     year: "Next",
